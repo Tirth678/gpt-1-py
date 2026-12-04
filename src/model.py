@@ -5,12 +5,10 @@ import matplotlib.pyplot as plt
 import math
 import time
 
-if torch.backends.mps.is_available():
-    device = "mps"
-elif torch.cuda.is_available():
-    device = "cuda"
+if __package__:
+    from .device import device
 else:
-    device = "cpu"
+    from device import device
 
 print(f"Using device: {device}")
 if device == "cuda":
