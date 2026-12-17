@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Train MiniLLM",
+			"type": "shell",
+			"command": "/Users/tirth/.local/share/virtualenvs/gsfcu-58M1z15z/bin/python",
+			"args": [
+				"-u",
+				"-m",
+				"src.train"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
